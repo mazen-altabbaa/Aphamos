@@ -44,24 +44,6 @@ Video retrieval remains challenging due to limited semantic alignment between na
 
 ---
 
-## Results
-
-### Panda-70M (best configuration: Interval frames selecting, PCA-512, both modalities)
-
-| R@1 | R@5 | R@10 | MRR |
-|---|---|---|---|
-| 0.637 | 0.803 | 0.853 | 0.708 |
-
-### MSR-VTT (best configuration: Interval frames selecting, PCA-512, both modalities)
-
-| R@1 | R@5 | R@10 | MRR |
-|---|---|---|---|
-| 0.387 | 0.600 | 0.720 | 0.483 |
-
-> Results are from a training-free system running locally on an RTX 2050 (4 GB VRAM). No fine-tuning or labeled data was used at any stage.
-
----
-
 ## Requirements
 
 - Python 3.12
